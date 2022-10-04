@@ -9,7 +9,7 @@
 ## Compromiso a la hora de hacerse responsable para realizar las tareas.
 ## Delegar tareas del proyecto colectivo.
 ## Colaboración de todo el equipo en el trabajo.
-# PLAN DE ACCION:
+# PLAN DE ACCIÓN:
 ## Es necesario relacionarse más y crear un ritmo de trabajo compartido aunque existan otras tareas diarias personales .
 ## Sugerir a cada integrante que fije un horario diario fijo para trabajar en el proyecto, al menos 15 minutos por día.
 ## Sugerir horarios diarios fijos para comunicarse por WhatsApp o dejar un comentario.
