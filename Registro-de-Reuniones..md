@@ -9,6 +9,7 @@ Welcome to the GSegundoSemestreFULLSTACK wiki!
 * 01/10 Primer encuentro de planificacion Sprint 1.
 * 05/10 Division de tareas a desarrollar en Sprint 1.
 * 12/10 Encuentro donde se reviso el avance individual de las tareas asignadas.
+* 21/10 Reunion de Revisión de Sprint. 
 
 
  
